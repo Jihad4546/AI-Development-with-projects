@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenShop Optimized</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-slate-900 text-white h-16 flex items-center px-6 md:px-10">
+    <div class="text-xl font-semibold tracking-wide">MyShop</div>
+    <div class="ml-auto flex items-center gap-6">
+      <ul class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <li><a href="#" class="hover:text-indigo-400 transition">Home</a></li>
+        <li><a href="#" class="hover:text-indigo-400 transition">Products</a></li>
+        <li><a href="#" class="hover:text-indigo-400 transition">About</a></li>
+        <li><a href="#" class="hover:text-indigo-400 transition">Contact</a></li>
+      </ul>
+
+      <!-- Cart -->
+      <div class="flex items-center gap-2 cursor-pointer">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" class="w-6 h-6">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.836l.383 1.437M7.5 14.25h9.75m-9.75 0a1.5 1.5 0 1 0 0 3m9.75-3a1.5 1.5 0 1 0 0 3M3.75 6h16.5l-1.5 7.5H6l-2.25-7.5Z" />
+        </svg>
+        <span class="md:hidden text-sm">Cart</span>
+      </div>
+
+      <!-- Hamburger -->
+      <button id="menuBtn" class="md:hidden flex flex-col gap-1">
+        <span class="w-6 h-0.5 bg-white transition"></span>
+        <span class="w-6 h-0.5 bg-white transition"></span>
+        <span class="w-6 h-0.5 bg-white transition"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden bg-slate-900 text-white px-6 py-6 space-y-4 md:hidden">
+    <a href="#" class="block text-sm">Home</a>
+    <a href="#" class="block text-sm">Products</a>
+    <a href="#" class="block text-sm">About</a>
+    <a href="#" class="block text-sm">Contact</a>
+  </div>
+
+  <!-- Banner Section -->
+  <section class="max-w-7xl mx-auto px-6 md:px-10 py-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <!-- Content -->
+      <div class="order-2 md:order-1 text-left">
+        <h1 class="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
+          Build Better Products <br class="hidden md:block" /> With Confidence
+        </h1>
+        <p class="mt-4 text-slate-600 text-base md:text-lg max-w-lg">
+          Design and develop high-quality digital products faster using modern tools and clean design systems inspired by real Figma workflows.
+        </p>
+      </div>
+
+      <!-- Image -->
+      <div class="order-1 md:order-2">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=600&fit=crop" alt="Banner Image" loading="lazy" class="w-full h-64 md:h-96 lg:h-[28rem] rounded-xl object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Plants Section -->
+  <!-- Plants Section -->
+<section class="max-w-7xl mx-auto px-6 md:px-10 py-20">
+  <div class="text-center max-w-xl mx-auto mb-14">
+    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Our Plants</h2>
+    <p class="mt-3 text-slate-600 text-sm md:text-base">Carefully selected plants to bring nature closer to your home</p>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+    <!-- Card Example -->
+    <div class="bg-white rounded-xl shadow-sm hover:shadow-md hover:scale-105 transition-transform duration-300">
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=400&h=300&fit=crop" alt="Aloe Vera" loading="lazy" class="w-full h-48 md:h-56 lg:h-64 object-cover rounded-t-xl" />
+      <div class="p-4">
+        <h3 class="font-semibold text-slate-800">Aloe Vera</h3>
+        <p class="text-green-600 font-medium mt-1">$18.00</p>
+        <button class="mt-4 w-full bg-slate-900 text-white py-2 rounded-lg text-sm hover:bg-slate-800 transition">Add to cart</button>
+      </div>
+    </div>
+
+    <!-- Duplicate Card Example -->
+    <div class="bg-white rounded-xl shadow-sm hover:shadow-md hover:scale-105 transition-transform duration-300">
+      <img src="https://images.unsplash.com/photo-1498842812179-c81beecf902c?w=400&h=300&fit=crop" alt="Monstera" loading="lazy" class="w-full h-48 md:h-56 lg:h-64 object-cover rounded-t-xl" />
+      <div class="p-4">
+        <h3 class="font-semibold text-slate-800">Monstera</h3>
+        <p class="text-green-600 font-medium mt-1">$24.00</p>
+        <button class="mt-4 w-full bg-slate-900 text-white py-2 rounded-lg text-sm">Add to cart</button>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm hover:shadow-md hover:scale-105 transition-transform duration-300">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=400&h=300&fit=crop" alt="Snake Plant" loading="lazy" class="w-full h-48 md:h-56 lg:h-64 object-cover rounded-t-xl" />
+      <div class="p-4">
+        <h3 class="font-semibold text-slate-800">Snake Plant</h3>
+        <p class="text-green-600 font-medium mt-1">$20.00</p>
+        <button class="mt-4 w-full bg-slate-900 text-white py-2 rounded-lg text-sm">Add to cart</button>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm hover:shadow-md hover:scale-105 transition-transform duration-300">
+      <img src="https://images.unsplash.com/photo-1524594163433-1b2c4c2f18c6?w=400&h=300&fit=crop" alt="Peace Lily" loading="lazy" class="w-full h-48 md:h-56 lg:h-64 object-cover rounded-t-xl" />
+      <div class="p-4">
+        <h3 class="font-semibold text-slate-800">Peace Lily</h3>
+        <p class="text-green-600 font-medium mt-1">$22.00</p>
+        <button class="mt-4 w-full bg-slate-900 text-white py-2 rounded-lg text-sm">Add to cart</button>
+      </div>
+    </div>
+
+    <!-- পরের card গুলোও একইভাবে থাকবে -->
+  </div>
+</section>
+
+
+  <!-- Plants Lover Section -->
+  <section class="max-w-7xl mx-auto px-6 md:px-10 py-20">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div class="order-1">
+        <img src="https://images.unsplash.com/photo-1498842812179-c81beecf902c?w=600&h=400&fit=crop" alt="Plant Lover" loading="lazy" class="w-full h-64 md:h-96 rounded-2xl object-cover" />
+      </div>
+      <div class="order-2 text-left">
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Why Plant Lovers Choose Us</h2>
+        <ul class="mt-6 space-y-4 text-slate-600 text-base">
+          <li class="flex gap-3"><span class="text-green-600 font-bold">✓</span> Hand-picked healthy plants</li>
+          <li class="flex gap-3"><span class="text-green-600 font-bold">✓</span> Eco-friendly packaging</li>
+          <li class="flex gap-3"><span class="text-green-600 font-bold">✓</span> Easy care instructions</li>
+          <li class="flex gap-3"><span class="text-green-600 font-bold">✓</span> Fast & safe delivery</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Section -->
+  <section class="relative bg-cover bg-center py-24 px-6" style="background-image: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=1200&h=800&fit=crop');">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="relative max-w-2xl mx-auto text-center text-white">
+      <h2 class="text-3xl md:text-4xl font-bold">Join the Colorful Bunch</h2>
+      <p class="mt-3 text-sm md:text-base text-gray-200">Subscribe to get special offers, free giveaways, and plant care tips.</p>
+      <div class="mt-8 flex flex-col sm:flex-row items-center gap-4">
+        <input type="email" placeholder="Enter your email" loading="lazy" class="w-full sm:flex-1 px-5 py-3 rounded-full text-slate-900 outline-none placeholder-gray-400" />
+        <button class="w-full sm:w-auto px-8 py-3 rounded-full bg-green-600 hover:bg-green-700 transition text-white font-medium">Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-gray-300 mt-20">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 py-16 grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div>
+        <h3 class="text-xl font-semibold text-white">GreenShop</h3>
+        <p class="mt-4 text-sm leading-relaxed">Bringing nature closer to your home with carefully selected plants and modern design.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-medium mb-4">Company</h4>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#" class="hover:text-white transition">Home</a></li>
+          <li><a href="#" class="hover:text-white transition">Features</a></li>
+          <li><a href="#" class="hover:text-white transition">About</a></li>
+          <li><a href="#" class="hover:text-white transition">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-medium mb-4">Support</h4>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#" class="hover:text-white transition">Help Center</a></li>
+          <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-white transition">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-medium mb-4">Follow Us</h4>
+        <div class="flex gap-4">
+          <a href="#" class="hover:text-white transition">🌐</a>
+          <a href="#" class="hover:text-white transition">🐦</a>
+          <a href="#" class="hover:text-white transition">📸</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 py-6 text-sm text-center md:text-left">
+        © 2026 GreenShop. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
+  </script>
+
+</body>
+</html>
